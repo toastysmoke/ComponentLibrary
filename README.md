@@ -67,7 +67,7 @@ On Windows use `py complib.py`. No arguments are needed; choose from the menu:
 - **Remove** shows a numbered list. Enter list numbers (`1 3-5`) or LCSC numbers, then confirm.
 - **Ctrl+C** cancels the current action and returns to the menu. At the menu it quits.
 
-The library is created in `~/Documents/Kicad/complib` unless the `COMPLIB_DIR` environment variable is set. Option 6 picks a different folder. Your folder and update choices are remembered in `~/.local/share/complib/settings.json`.
+The library is created in `lib/` next to `complib.py` unless the `COMPLIB_DIR` environment variable is set. Option 6 picks a different folder. Your folder and update choices are remembered in `~/.local/share/complib/settings.json`.
 
 ## 4. Connect it to KiCad (once)
 

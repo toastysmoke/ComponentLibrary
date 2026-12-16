@@ -25,7 +25,7 @@ UPDATE_EVERY = 24 * 3600   # seconds between automatic update checks
 PART_TIMEOUT = 180         # seconds allowed to download one part
 KEEP_BACKUPS = 10
 HOME = Path(os.environ.get("COMPLIB_HOME") or Path.home() / ".local/share/complib")
-DEFAULT_DIR = Path(os.environ.get(PATH_VAR) or Path.home() / "Documents/Kicad/complib")
+DEFAULT_DIR = Path(os.environ.get(PATH_VAR) or Path(__file__).resolve().parent / "lib")
 
 
 class Error(Exception):
