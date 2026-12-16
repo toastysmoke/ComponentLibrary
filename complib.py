@@ -588,7 +588,6 @@ MENU = [
     ("List parts", menu_list),
     ("Check library", menu_check),
     ("Update easyeda2kicad now", menu_update),
-    ("Change library folder", menu_folder),
     ("Turn automatic updates on/off", menu_auto_update),
 ]
 
@@ -598,7 +597,7 @@ def main():
         print("complib takes no arguments; choose from the menu instead.")
     settings = load_settings()
     while True:
-        root = Path(settings["library"]).expanduser().resolve()
+        root = Path(__file__).resolve().parent / "lib"
         print(f"\nLibrary: {root}")
         print(f"Automatic updates: {'on' if settings['auto_update'] else 'off'}\n")
         for i, (label, _) in enumerate(MENU, 1):
